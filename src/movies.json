@@ -1,0 +1,32 @@
+[
+    {
+        "type": "movie",
+        "title": "",
+        "classifications": [],
+        "country": "",
+        "release_date": "",
+        "duration": "",
+        "introduction": "",
+        "cover": "",
+        "score": "",
+        "status": "已看",
+        "status_time": "",
+        "imdb": "",
+        "douban_link": "https://movie.douban.com/subject/36369452/"
+    },
+    {
+        "type": "movie",
+        "title": "",
+        "classifications": [],
+        "country": "",
+        "release_date": "",
+        "duration": "",
+        "introduction": "",
+        "cover": "",
+        "score": "",
+        "status": "已看",
+        "status_time": "",
+        "imdb": "",
+        "douban_link": "https://movie.douban.com/subject/36151692/"
+    }
+]

@@ -1,0 +1,6 @@
+更改为 npm install xpath-html
+import { XPath } from 'xpath-html';
+
+const html = `...`; // 你的HTML
+const node = XPath.fromPageSource(html).findElement("//*[@id='content']/div[2]/div[1]/div[2]/div");
+console.log(node.getText());
